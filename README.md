@@ -12,9 +12,9 @@ Repositorio para tarea 2.4 ED
 - Tutoria Primer
 
 ## PROFESORES
--Sergio Laguna Olmo
--Raúl Martínez Salvador
--Jorge Sánchez Coque
--Pilar Perelló Pascual
--Borja Mantecón Fernandez
--Oscar García Escudero
+- Sergio Laguna Olmo
+- Raúl Martínez Salvador
+- Jorge Sánchez Coque
+- Pilar Perelló Pascual
+- Borja Mantecón Fernandez
+- Oscar García Escudero
