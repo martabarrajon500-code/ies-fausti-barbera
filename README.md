@@ -1,5 +1,5 @@
 # Ies-fausti-barbera
-Repositorio para tarea 2.4 ED
+En este repositorio vamos a hacer la tarea 2.4 de Entornos de Desarrollo.
 
 ## MODULOS 1ºDAM
 - Entorns de Desenrotllament
