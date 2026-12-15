@@ -2,7 +2,7 @@
 
 En esta asignatura estamos preparando como será el TFG.
 
-- **Docente:** Raúl Martínez Salvador
+- **Docente:** Oscar García Escudero
 - **Curso:** 1.º DAM
 
 ```
