@@ -1,4 +1,4 @@
-# Nombre del Módulo
+# BASES DE DATOS
 
 Descripción breve de lo que se trabaja en este módulo.
 
