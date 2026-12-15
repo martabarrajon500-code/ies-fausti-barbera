@@ -1,6 +1,6 @@
 # Ies-fausti-barbera
 En este *repositorio* vamos a hacer la tarea 2.4 de **Entornos de Desarrollo**.
-![Logo del centro](main/logo_fausti.jpeg)
+img/![Logo del centro](main/logo_fausti.jpeg)
 
 ## MODULOS 1ºDAM
 - Entorns de Desenrotllament
