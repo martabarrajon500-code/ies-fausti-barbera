@@ -1,15 +1,13 @@
 # BASES DE DATOS
 
-Descripción breve de lo que se trabaja en este módulo.
+En esta asignatura se dan Bases de Datos.
 
-- **Docente:** Nombre y apellidos del profesor/a
-- **Curso:** 1.º / 2.º (curso académico)
+- **Docente:** Sergio Laguna Olmo
+- **Curso:** 1.º DAM
 
-## Comandos / Referencia
-
-
+```
 # Clone this repository
-$ git clone [https://github.com/amitmerchant1998/electron-markdownify](https://github.com/amitmerchant1998/electron-markdownify)
+$ git clone https://github.com/amitmerchant1990/electron-markdownify
 
 # Go into the repository
 $ cd electron-markdownify
@@ -19,3 +17,4 @@ $ npm install
 
 # Run the app
 $ npm start
+```
