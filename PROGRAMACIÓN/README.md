@@ -2,7 +2,7 @@
 
 En esta asignatura damos programación en java.
 
-- **Docente:** Raul
+- **Docente:** Raúl Martínez Salvador
 - **Curso:** 1.º DAM
 
 ```
