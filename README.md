@@ -1,5 +1,5 @@
 # Ies-fausti-barbera
-![Logo del centro](/logo_fausti.jpeg)
+
 En este *repositorio* vamos a hacer la tarea 2.4 de **Entornos de Desarrollo**.
 
 ## MODULOS 1ºDAM
@@ -19,3 +19,5 @@ En este *repositorio* vamos a hacer la tarea 2.4 de **Entornos de Desarrollo**.
 - Pilar Perelló Pascual
 - Borja Mantecón Fernandez
 - Oscar García Escudero
+
+![Logo del centro](/logo_fausti.jpeg)
